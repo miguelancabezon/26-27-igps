@@ -1,0 +1,31 @@
+@startgantt
+Title GTAVI Development Timeline
+Project starts 2016-05-01
+printscale monthly
+
+-- 1. CONCEPTO --
+
+[Definicion proyecto] starts 2016-05-01 and lasts 45 days
+
+[Diseño del feed para ti] starts 2016-05-15 and lasts 60 days
+
+[Definicion herramientas de creacion] starts 2016-06-01 and lasts 60 days
+
+[Diseño de integracion de musica y efectos] starts 2016-06-15 and lasts 60 days
+
+[Validacion del proyecto] happens at 2016-07-30
+
+-- 2. PRODUCTO --
+
+[Desarrollo del MVP] starts 2016-08-01 and lasts 60 days
+[Desarrollo edicion] starts 2016-09-01 and lasts 60 days
+[Desarrollo del perfil] starts 2016-12-01 and lasts 90 days
+[Lanzamiento internacional] happens at 2018-01-01 
+
+-- 3. TECNOLOGIA --
+
+[Investigacion de nuevas tecnologias] starts 2016-08-01 and lasts 60 days
+[Implementacion de infraestructura] starts 2016-09-01 and lasts 90 days
+[Optimización de rendimiento] starts 2016-11-01 and lasts 60 days
+[Evaluacion de nuevas tecnologias] starts 2016-12-01 and lasts 60 days
+@endgantt

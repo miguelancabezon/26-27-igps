@@ -1,0 +1,13 @@
+@startuml
+title Estados de una funcionalidad de tiktok 
+
+[*] --> Idea: propuesta del producto
+Idea --> Desarrollo: en progreso
+Desarrollo --> Publicado: listo para los usuarios
+Publicado --> Moderacion: revisión de contenido
+Moderacion --> [*]: aprobado o rechazado
+
+Canary : 1% de usuarios, alertas
+Rollout : 10% + 50% + 100% 
+
+@enduml
