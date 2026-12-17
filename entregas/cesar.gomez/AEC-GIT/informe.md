@@ -2,7 +2,7 @@
 
 ## Pasos seguidos
 - Sincronizar el fork con el repo del profesor desde GitHub
-- Clonarlo en el ordenador con git clone (el Sprimer cd falló porque no estaba en el Escritorio)
+- Clonarlo en el ordenador con git clone (el primer cd falló porque no estaba en el Escritorio)
 - Crear la carpeta entregas/cesar.gomez/AEC-GIT y el archivo informe.md.
 - Hacer el primer commit con el mensaje docs: nuevo archivo y subirlo con git push origin main.
 - Comprobarlo con git log y crear la rama docs/modificaciones.
@@ -27,4 +27,4 @@
 ![commit 2](capturas/15-commit2.png)
 
 ## Conclusión
-Con esta actividad he aprendido el flujo básico de trabajo con Git y GitHub. Trabajar en una rama aparte (docs/modificaciones) permite hacer cambios sin tocar la rama principal hasta que están listos, y hacer varios commits pequeños deja un historial claro de lo que se ha ido haciendo. Al final, con el merge se juntan los cambios en main y con la pull request se envían al repositorio del profesor.
+Con esta actividad he aprendido a manejarme con la terminal, a hacer ramas y a hacer commits.
