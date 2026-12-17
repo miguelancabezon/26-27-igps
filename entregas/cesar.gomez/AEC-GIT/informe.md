@@ -22,3 +22,9 @@
 ![git log](capturas/10-git-log.png)
 ![rama nueva](capturas/11-checkout-rama.png)
 ![carpeta capturas](capturas/12-mkdir-capturas.png)
+![rm de originales](capturas/13-rm.png)
+![commit 1](capturas/14-commit1.png)
+![commit 2](capturas/15-commit2.png)
+
+## Conclusión
+Con esta actividad he aprendido el flujo básico de trabajo con Git y GitHub. Trabajar en una rama aparte (docs/modificaciones) permite hacer cambios sin tocar la rama principal hasta que están listos, y hacer varios commits pequeños deja un historial claro de lo que se ha ido haciendo. Al final, con el merge se juntan los cambios en main y con la pull request se envían al repositorio del profesor.
