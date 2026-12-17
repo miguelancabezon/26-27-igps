@@ -1,5 +1,13 @@
 # AEC-GIT · César Gómez
 
+## Pasos seguidos
+- Sincronizar el fork con el repo del profesor desde GitHub
+- Clonarlo en el ordenador con git clone (el Sprimer cd falló porque no estaba en el Escritorio)
+- Crear la carpeta entregas/cesar.gomez/AEC-GIT y el archivo informe.md.
+- Hacer el primer commit con el mensaje docs: nuevo archivo y subirlo con git push origin main.
+- Comprobarlo con git log y crear la rama docs/modificaciones.
+- Guardar las capturas en la carpeta capturas y añadirlas al informe.
+
 ## Capturas
 
 ![Sync fork](capturas/01-sync-fork.png)
